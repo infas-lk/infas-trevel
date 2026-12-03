@@ -21,12 +21,18 @@
     .logo { font-size:26px; font-weight:900; letter-spacing:2px; text-shadow:0 2px 10px #000; }
     .logo span { color:#d4af37; }
     .btn { background:#d4af37; color:#000; padding:11px 24px; border-radius:30px; text-decoration:none; font-weight:800; }
+    .nav-links { display:flex; gap:12px; align-items:center; }
+    .nav-links a { color:#fff; text-decoration:none; font-weight:700; font-size:15px; text-shadow:0 1px 5px #000; }
 
     .hero { flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
     .hero small { color:#d4af37; letter-spacing:4px; font-weight:700; margin-bottom:12px; }
     .hero h1 { font-size:60px; line-height:1.1; text-transform:uppercase; text-shadow:0 2px 15px #000; }
     .hero h1 span { color:#d4af37; font-style:italic; text-transform:none; }
     .hero p { margin:18px 0 28px; max-width:600px; line-height:1.6; color:#fff; text-shadow:0 1px 5px #000; }
+    .hero-btns { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
+    .hero-btns a { padding:13px 26px; border-radius:30px; text-decoration:none; font-weight:800; }
+    .hero-btns .gold { background:#d4af37; color:#000; }
+    .hero-btns .white { background:#fff; color:#000; }
 
     /* LEFT KEEZHA - NUMBER MATTUM, CALL NOW TEXT ILLA */
     .left-num { position:fixed; left:18px; bottom:18px; z-index:10; background:#d4af37; color:#000; padding:13px 20px; border-radius:30px; text-decoration:none; font-weight:900; font-size:17px; box-shadow:0 5px 20px rgba(0,0,0,0.5); }
@@ -35,7 +41,7 @@
     .dot { width:10px; height:10px; background:#ffffff80; border-radius:50%; cursor:pointer; }
     .dot.active { background:#d4af37; width:28px; border-radius:20px; }
 
-    @media(max-width:768px){ .hero h1 { font-size:38px; } .logo { font-size:20px; } body { overflow:auto; } .left-num { font-size:14px; padding:10px 14px; left:12px; bottom:12px; } }
+    @media(max-width:768px){ .hero h1 { font-size:38px; } .logo { font-size:20px; } body { overflow:auto; } .left-num { font-size:14px; padding:10px 14px; left:12px; bottom:12px; } .nav-links a { display:none; } }
   </style>
 </head>
 <body>
@@ -53,12 +59,22 @@
 <div class="content">
   <nav>
     <div class="logo">INFAS<span>TRAVELS</span></div>
-    <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+    <div class="nav-links">
+      <a href="product.html">Product</a>
+      <a href="service.html">Service</a>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+    </div>
   </nav>
   <div class="hero">
     <small>✦ INFAS TRAVELS - LUXURY EXPERIENCE ✦</small>
     <h1>Travel Beyond<br><span>Your Dreams</span></h1>
     <p>Maldives, Switzerland, Dubai - A royal journey to the most beautiful places in the world. . 5 Star Stay, Private Guide, Full Comfort.</p>
+    <div class="hero-btns">
+      <a href="product.html" class="gold">View Products</a>
+      <a href="service.html" class="white">Our Services</a>
+      <a href="contact.html" class="white">Contact Us</a>
+    </div>
   </div>
   <div class="dots"><div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
 </div>
