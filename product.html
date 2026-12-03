@@ -17,6 +17,8 @@
     .logo { font-size:20px; font-weight:900; letter-spacing:1px; text-decoration:none; color:#fff; text-shadow:0 2px 10px #000; }
     .logo span { color:#d4af37; }
     .btn { background:#d4af37; color:#000; padding:8px 16px; border-radius:30px; text-decoration:none; font-weight:800; font-size:13px; }
+    .nav-links { display:flex; gap:14px; align-items:center; }
+    .nav-links a { color:#fff; text-decoration:none; font-weight:700; font-size:14px; text-shadow:0 1px 5px #000; }
     .head { text-align:center; padding:8px 15px 15px; }
     .head small { color:#d4af37; letter-spacing:3px; font-weight:700; font-size:10px; }
     .head h1 { font-size:32px; margin:6px 0; text-transform:uppercase; }
@@ -31,9 +33,13 @@
     .box-body p { font-size:12px; line-height:1.5; color:#ddd; margin-bottom:10px; min-height:36px; }
     .price { background:#d4af37; color:#000; display:inline-block; padding:6px 14px; border-radius:20px; font-weight:900; font-size:14px; }
     .price small { font-size:10px; display:block; font-weight:700; }
+    .bottom-btns { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; padding:0 4% 80px; }
+    .bottom-btns a { padding:12px 22px; border-radius:30px; text-decoration:none; font-weight:800; font-size:14px; }
+    .bottom-btns .gold { background:#d4af37; color:#000; }
+    .bottom-btns .white { background:#fff; color:#000; }
     .left-num { position:fixed; left:14px; bottom:14px; z-index:10; background:#d4af37; color:#000; padding:9px 14px; border-radius:30px; text-decoration:none; font-weight:900; font-size:13px; }
     @media(max-width:900px){ .grid { grid-template-columns:repeat(2, 1fr); } }
-    @media(max-width:600px){ .grid { grid-template-columns:1fr; } .head h1 { font-size:26px; } }
+    @media(max-width:600px){ .grid { grid-template-columns:1fr; } .head h1 { font-size:26px; } .nav-links a { display:none; } }
   </style>
 </head>
 <body>
@@ -47,7 +53,12 @@
 <div class="content">
   <nav>
     <a href="index.html" class="logo">INFAS<span>TRAVELS</span></a>
-    <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="service.html">Service</a>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+    </div>
   </nav>
   <div class="head">
     <small>✦ WHAT WE DO ✦</small>
@@ -61,6 +72,11 @@
     <div class="box"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🏝️</div><h2>Tour Packages</h2><p>Family, Honeymoon, Friends Trip - Full Plan</p><div class="price"><small>FROM</small>LKR 95,000</div></div></div>
     <div class="box"><img src="https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🚗</div><h2>Cab & Transport</h2><p>Airport Pickup, Private Car, Van - Safe Travel</p><div class="price"><small>FROM</small>LKR 5,000</div></div></div>
     <div class="box"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🎫</div><h2>Activities</h2><p>Snorkeling, Desert Safari, City Tour, Water Sports</p><div class="price"><small>FROM</small>LKR 8,500</div></div></div>
+  </div>
+  <div class="bottom-btns">
+    <a href="index.html" class="white">Back to Home</a>
+    <a href="service.html" class="white">Our Services</a>
+    <a href="contact.html" class="gold">Contact Us</a>
   </div>
 </div>
 <a href="tel:+94751316926" class="left-num">📞 +94 75 131 6926</a>
